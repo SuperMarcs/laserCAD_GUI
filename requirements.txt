@@ -1,0 +1,4 @@
+# Install into FreeCAD's Python environment. FreeCAD supplies its own Qt binding.
+numpy
+# Required for the detector analysis dialog and its exports (QtAgg backend).
+matplotlib>=3.5
